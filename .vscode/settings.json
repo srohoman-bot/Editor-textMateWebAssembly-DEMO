@@ -1,0 +1,7 @@
+{
+  "editor.textMateWebAssembly": false,
+  "editor.experimentalGpuAcceleration": "off",
+  "editor.wordWrap": "off",
+  "editor.minimap.enabled": false,
+  "workbench.startupEditor": "none"
+}
